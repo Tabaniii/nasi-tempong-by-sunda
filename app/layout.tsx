@@ -7,7 +7,7 @@ export default function RootLayout({children}: Readonly<{children: React.ReactNo
       <body>
         {children}
         <script
-          src="https://eightdel.tech/widget/revision.js"
+          src="https://os.eightdel.tech/widget/revision.js"
           data-project="wp_ff27bb6724c9b3e6f2f10ecc"
           defer
         />
